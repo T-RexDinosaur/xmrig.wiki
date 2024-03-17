@@ -1,1 +1,1 @@
-#T-RexDinosaur/xmrig
+[https://xmrig.com/docs/miner](https://xmrig.com/docs/miner)
