@@ -1,3 +1,0 @@
-<!DOCTYPE HTML>
-<html>Title</html>
-<header> T-RexDinosaur/xmrig </h1>
